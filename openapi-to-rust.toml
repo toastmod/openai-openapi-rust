@@ -1,0 +1,17 @@
+# Created by openapi-to-rust init.
+[generator]
+spec_path = "https://raw.githubusercontent.com/openai/openai-openapi/refs/heads/main/openapi.yaml"
+output_dir = "src/generated"
+module_name = "openapi"
+
+[client]
+operations = [
+  "tag:Chat"
+]
+prune_models = true
+
+[features]
+enable_async_client = true
+
+[http_client.tracing]
+enabled = false
