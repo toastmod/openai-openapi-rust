@@ -4,7 +4,7 @@
 
 **Note:** The `openapi-to-rust` tool was used to generate this code and only includes specs under the `Chat` tag. It can be easily recreated and is just here for my personal use. If you want to access the rest of the openai-openapi spec then clone this and see [Configuration](#configuration).
 
-The generator output is understandably verbose, and without selecting specific tage compilation and caching will... uh... crash vscode... This code should be treated as a sys crate would, I will not be making an abstraction library on top of this.
+The generator output is understandably verbose. Without selecting specific tags, compilation and caching will... uh... crash vscode... This code should be treated as a sys crate would, I will not be making an abstraction library on top of this.
 
 See src/lib.rs for example usage.
 
